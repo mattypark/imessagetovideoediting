@@ -1,0 +1,24 @@
+# deps
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# secrets
+.env
+.env.*
+sa-key.json
+*.serviceaccount.json
+
+# runtime data
+clips/
+output/
+feedback/
+agent/sessions.json
+agent/terac-project.json
+*.mp4
+*.mov
+
+# os
+.DS_Store
+*.log
